@@ -192,3 +192,6 @@ export type AgentEvent =
 	| { type: "tool_execution_start"; toolCallId: string; toolName: string; args: any }
 	| { type: "tool_execution_update"; toolCallId: string; toolName: string; args: any; partialResult: any }
 	| { type: "tool_execution_end"; toolCallId: string; toolName: string; result: any; isError: boolean };
+
+// Re-export types used in AgentOptions
+export type { ThinkingBudgets, Transport } from "@mariozechner/pi-ai";
