@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Fixed
+
+- Restored the `@mariozechner/pi-ai` imports in `Agent` and removed a stray statement that broke compilation.
+
 ## [0.55.0] - 2026-02-24
 
 ## [0.54.2] - 2026-02-23
