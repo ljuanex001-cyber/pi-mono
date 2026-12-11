@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Fixed
+
+- Restored the missing `getDocsPath` import in `AgentSession` so missing-model and missing-API-key errors compile and link to the providers docs again.
+
 ## [0.55.0] - 2026-02-24
 
 ### Breaking Changes
