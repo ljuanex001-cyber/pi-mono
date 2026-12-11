@@ -460,9 +460,10 @@ function getWebSocketConstructor(): WebSocketConstructor | null {
 
 function headersToRecord(headers: Headers): Record<string, string> {
 	const out: Record<string, string> = {};
-	for (const [key, value] of headers.entries()) {
+	// Use forEach which is more universally supported
+	headers.forEach((value: string, key: string) => {
 		out[key] = value;
-	}
+	});
 	return out;
 }
 
